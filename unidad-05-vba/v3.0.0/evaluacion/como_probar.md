@@ -1,0 +1,3 @@
+## Matriz de pruebas
+Teclee las fechas en REGISTRO con el formato reconocido por su Excel (no copie una fecha almacenada como texto). Escriba los números con el separador decimal local. Use PRUEBAS del Excel: columnas A:N contienen los casos y expectativas; O:T son resultados observados, V es evidencia (incluya B9 en R1–R3); U compara números, vigencia y entrada. Escriba los resultados sin símbolos de moneda. Desplace horizontalmente si es necesario; COINCIDE solo compara lo declarado, no demuestra ejecución. I=ingresos E=egresos S=saldo.
+Respete el orden y las copias independientes indicadas en cada caso.

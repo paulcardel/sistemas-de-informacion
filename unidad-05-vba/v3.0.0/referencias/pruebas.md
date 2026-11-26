@@ -1,0 +1,2 @@
+# Pruebas y evidencia
+PRUEBAS registra valores observados, no cifras copiadas del esperado. COINCIDE compara los resultados declarados, no certifica la ejecución. BITACORA conserva la etapa, código instalado, resultado y evidencia. T13–T15 y R1–R3 se ejecutan en copias según las consignas. No modifique el historial del libro principal salvo mediante las macros. El estado PENDIENTE o ERROR FILA implica no usar indicadores anteriores. La rúbrica no depende de la plataforma IA.

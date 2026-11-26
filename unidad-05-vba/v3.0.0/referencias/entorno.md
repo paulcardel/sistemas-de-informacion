@@ -1,0 +1,2 @@
+# Entorno seguro
+Excel de escritorio Windows o Mac. Guarde en XLSM local. Excel web no ejecuta VBA. En Windows: Archivo > Opciones > Personalizar cinta > Programador; en Mac: Excel > Preferencias/Configuración > Cinta y barra de herramientas. Use solo archivos confiables y políticas institucionales; nunca desactive globalmente la seguridad. Si el equipo impide ejecutar macros, recurra al laboratorio autorizado. El simulador web no ejecuta VBA.

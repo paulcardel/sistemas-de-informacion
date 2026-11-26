@@ -1,0 +1,2 @@
+# Variables y tipos
+Dim declara una variable. String: texto; Long: enteros de filas; Currency: punto fijo con cuatro decimales; Date: fecha/hora; Variant: tipo variable. El monto de la práctica se valida como número, rango y máximo dos decimales antes de convertirlo con CCur. La regla de dos decimales es didáctica, no una propiedad de Currency. Una celda almacena datos en Excel; una variable representa un valor durante la ejecución. Use F8 y la ventana Locales para observar cambios.

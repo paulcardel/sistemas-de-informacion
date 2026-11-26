@@ -1,0 +1,2 @@
+# Procedimientos y funciones
+Sub ejecuta acciones; Function retorna un valor asignándolo a su nombre. ByVal pasa el valor de un argumento (en referencias a objetos, pasa una copia de la referencia). Public permite acceso desde otros módulos; Private limita el acceso al módulo. Las funciones con parámetros no se ejecutan desde la lista de macros. SaldoCaja es una UDF y se llama en una celda; los procedimientos RegistrarMovimiento y ActualizarReporte se ejecutan desde Macros. Pegue bloques completos después de End Sub/End Function, no dentro de ellos.

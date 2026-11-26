@@ -1,0 +1,2 @@
+# Macros y editor
+Una macro es un procedimiento que automatiza acciones. El grabador traduce acciones de Excel a código; puede registrar referencias dependientes de la selección. Conserve FormatoReporteGrabado en su módulo original. Para código propio: Programador > Visual Basic > Insertar > Módulo estándar. Option Explicit va al principio y obliga a declarar variables. Depuración > Compilar VBAProject comprueba la compilación; F8 avanza una instrucción. La compilación no demuestra que los resultados sean correctos.

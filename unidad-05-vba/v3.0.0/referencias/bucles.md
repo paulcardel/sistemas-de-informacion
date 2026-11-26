@@ -1,0 +1,2 @@
+# Bucles
+For...Next recorre una secuencia de índices; For Each...Next recorre objetos de una colección. Un acumulador se inicializa antes del bucle y recibe cada importe una sola vez. En UltimaFila se recorre A:E para evitar sobrescribir una fila parcialmente ocupada; en ActualizarReporte se recorre el historial desde la fila 5. Pruebe dos actualizaciones consecutivas: deben dar el mismo resultado, no sumar otra vez.

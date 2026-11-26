@@ -1,0 +1,2 @@
+# Decisiones
+If evalúa una condición. Else se ejecuta si la condición es falsa; ElseIf permite evaluar otra condición. Exit Sub termina el procedimiento antes de escribir datos si hay error; Exit Function termina una función. En VBA And y Or no ofrecen cortocircuito: valide los tipos antes de conversiones. Ejemplo ajeno al reto: `If cantidad > 10 Then MsgBox "Revisar pedido"`. Para el reto E10, razone sobre los tres casos positivo, negativo y cero; no entregue código resuelto.
