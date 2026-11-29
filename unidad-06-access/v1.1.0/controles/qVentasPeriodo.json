@@ -1,0 +1,29 @@
+{
+  "consulta": "qVentasPeriodo",
+  "filas_esperadas": [
+    [
+      1001,
+      "Alba",
+      "Teclado",
+      48
+    ],
+    [
+      1001,
+      "Alba",
+      "Mouse",
+      45
+    ],
+    [
+      1002,
+      "Brisa",
+      "Monitor",
+      150
+    ],
+    [
+      1002,
+      "Brisa",
+      "Cable",
+      16
+    ]
+  ]
+}

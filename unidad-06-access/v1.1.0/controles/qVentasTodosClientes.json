@@ -1,0 +1,25 @@
+{
+  "consulta": "qVentasTodosClientes",
+  "filas_esperadas": [
+    [
+      1,
+      "Alba",
+      188
+    ],
+    [
+      2,
+      "Brisa",
+      166
+    ],
+    [
+      3,
+      "Cima",
+      320
+    ],
+    [
+      4,
+      "Delta",
+      0
+    ]
+  ]
+}

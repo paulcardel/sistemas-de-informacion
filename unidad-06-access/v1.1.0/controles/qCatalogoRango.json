@@ -1,0 +1,20 @@
+{
+  "consulta": "qCatalogoRango",
+  "filas_esperadas": [
+    [
+      104,
+      "Base",
+      35
+    ],
+    [
+      101,
+      "Teclado",
+      25
+    ],
+    [
+      103,
+      "Mouse",
+      15
+    ]
+  ]
+}

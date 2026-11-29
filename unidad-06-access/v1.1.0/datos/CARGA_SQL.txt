@@ -1,0 +1,25 @@
+Ejecutar una instrucción cada vez en Vista SQL, tras crear las tablas y relaciones. Alternativamente, cargar CSV siguiendo la guía. No usar ambas rutas.
+
+INSERT INTO Clientes (IdCliente, Nombre, Ciudad) VALUES (1, 'Alba', 'Cuenca');
+INSERT INTO Clientes (IdCliente, Nombre, Ciudad) VALUES (2, 'Brisa', 'Loja');
+INSERT INTO Clientes (IdCliente, Nombre, Ciudad) VALUES (3, 'Cima', 'Cuenca');
+INSERT INTO Clientes (IdCliente, Nombre, Ciudad) VALUES (4, 'Delta', 'Azogues');
+
+INSERT INTO Productos (IdProducto, Producto, PrecioLista) VALUES (101, 'Teclado', 25);
+INSERT INTO Productos (IdProducto, Producto, PrecioLista) VALUES (102, 'Monitor', 160);
+INSERT INTO Productos (IdProducto, Producto, PrecioLista) VALUES (103, 'Mouse', 15);
+INSERT INTO Productos (IdProducto, Producto, PrecioLista) VALUES (104, 'Base', 35);
+INSERT INTO Productos (IdProducto, Producto, PrecioLista) VALUES (105, 'Cable', 8);
+
+INSERT INTO Pedidos (IdPedido, IdCliente, FechaPedido) VALUES (1001, 1, DateSerial(2026,11,1));
+INSERT INTO Pedidos (IdPedido, IdCliente, FechaPedido) VALUES (1002, 2, DateSerial(2026,11,2));
+INSERT INTO Pedidos (IdPedido, IdCliente, FechaPedido) VALUES (1003, 1, DateSerial(2026,11,5));
+INSERT INTO Pedidos (IdPedido, IdCliente, FechaPedido) VALUES (1004, 3, DateSerial(2026,11,6));
+
+INSERT INTO DetallePedido (IdDetalle, IdPedido, IdProducto, Cantidad, PrecioVenta) VALUES (1, 1001, 101, 2, 24);
+INSERT INTO DetallePedido (IdDetalle, IdPedido, IdProducto, Cantidad, PrecioVenta) VALUES (2, 1001, 103, 3, 15);
+INSERT INTO DetallePedido (IdDetalle, IdPedido, IdProducto, Cantidad, PrecioVenta) VALUES (3, 1002, 102, 1, 150);
+INSERT INTO DetallePedido (IdDetalle, IdPedido, IdProducto, Cantidad, PrecioVenta) VALUES (4, 1002, 105, 2, 8);
+INSERT INTO DetallePedido (IdDetalle, IdPedido, IdProducto, Cantidad, PrecioVenta) VALUES (5, 1003, 104, 2, 35);
+INSERT INTO DetallePedido (IdDetalle, IdPedido, IdProducto, Cantidad, PrecioVenta) VALUES (6, 1003, 101, 1, 25);
+INSERT INTO DetallePedido (IdDetalle, IdPedido, IdProducto, Cantidad, PrecioVenta) VALUES (7, 1004, 102, 2, 160);

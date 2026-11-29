@@ -1,0 +1,13 @@
+{
+  "consulta": "qClientesCuenca",
+  "filas_esperadas": [
+    [
+      "Alba",
+      "Cuenca"
+    ],
+    [
+      "Cima",
+      "Cuenca"
+    ]
+  ]
+}

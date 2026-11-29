@@ -1,0 +1,456 @@
+{
+  "schema_version": 1,
+  "unit": "U06",
+  "material_academico": "1.1",
+  "distribucion": "1.1.0",
+  "repo": "paulcardel/sistemas-de-informacion",
+  "ref": "main",
+  "base_path": "unidad-06-access/v1.1.0",
+  "mapa": "MAPA_DIAPOSITIVAS.md",
+  "preparacion": "PREPARACION.md",
+  "fuentes": "FUENTES.md",
+  "demos": {
+    "D1": {
+      "archivo": "demos/D1.md",
+      "diapositivas": [
+        21
+      ]
+    },
+    "D2": {
+      "archivo": "demos/D2.md",
+      "diapositivas": [
+        23,
+        24,
+        25
+      ]
+    },
+    "D3": {
+      "archivo": "demos/D3.md",
+      "diapositivas": [
+        26,
+        27
+      ]
+    },
+    "D4": {
+      "archivo": "demos/D4.md",
+      "diapositivas": [
+        28,
+        29
+      ],
+      "datos": [
+        "Clientes",
+        "DetallePedido",
+        "Pedidos",
+        "Productos",
+        "carga_sql"
+      ]
+    },
+    "D5": {
+      "archivo": "demos/D5.md",
+      "diapositivas": [
+        31
+      ]
+    },
+    "D6": {
+      "archivo": "demos/D6.md",
+      "diapositivas": [
+        33,
+        34
+      ]
+    },
+    "D7": {
+      "archivo": "demos/D7.md",
+      "subpasos": [
+        "D7.1",
+        "D7.2",
+        "D7.3",
+        "D7.4",
+        "D7.5",
+        "D7.6",
+        "D7.7",
+        "D7.8"
+      ]
+    },
+    "D7.1": {
+      "archivo": "demos/D7.1.md",
+      "diapositivas": [
+        38
+      ],
+      "consultas": [
+        "qClientesCuenca"
+      ]
+    },
+    "D7.2": {
+      "archivo": "demos/D7.2.md",
+      "diapositivas": [
+        39,
+        40,
+        41
+      ],
+      "consultas": [
+        "qCatalogoRango"
+      ]
+    },
+    "D7.3": {
+      "archivo": "demos/D7.3.md",
+      "diapositivas": [
+        43
+      ],
+      "consultas": [
+        "qPedidosCliente"
+      ]
+    },
+    "D7.4": {
+      "archivo": "demos/D7.4.md",
+      "diapositivas": [
+        44
+      ],
+      "consultas": [
+        "qClientesConteo"
+      ]
+    },
+    "D7.5": {
+      "archivo": "demos/D7.5.md",
+      "diapositivas": [
+        45,
+        46
+      ],
+      "consultas": [
+        "qLineasVenta"
+      ]
+    },
+    "D7.6": {
+      "archivo": "demos/D7.6.md",
+      "diapositivas": [
+        47,
+        48,
+        49
+      ],
+      "consultas": [
+        "qTotalPedido",
+        "qVentasCliente",
+        "qVentasTodosClientes"
+      ]
+    },
+    "D7.7": {
+      "archivo": "demos/D7.7.md",
+      "diapositivas": [
+        50,
+        51
+      ],
+      "consultas": [
+        "qClientes180",
+        "qVentasPeriodo"
+      ]
+    },
+    "D7.8": {
+      "archivo": "demos/D7.8.md",
+      "diapositivas": [
+        52
+      ],
+      "nota": "Código en diapositivas/52.tex; usar una copia de trabajo."
+    },
+    "D8": {
+      "archivo": "demos/D8.md",
+      "diapositivas": [
+        54,
+        55
+      ],
+      "consultas": [
+        "qLineasVenta",
+        "qVentasCliente"
+      ]
+    }
+  },
+  "diapositivas": {
+    "1": {
+      "archivo": "diapositivas/01.tex",
+      "titulo": "Portada"
+    },
+    "2": {
+      "archivo": "diapositivas/02.tex",
+      "titulo": "Una empresa que recibe pedidos"
+    },
+    "3": {
+      "archivo": "diapositivas/03.tex",
+      "titulo": "Del archivo de ventas a una base de datos"
+    },
+    "4": {
+      "archivo": "diapositivas/04.tex",
+      "titulo": "Base de datos y sistema gestor"
+    },
+    "5": {
+      "archivo": "diapositivas/05.tex",
+      "titulo": "La relación como estructura de datos"
+    },
+    "6": {
+      "archivo": "diapositivas/06.tex",
+      "titulo": "Dominios y significado de los campos"
+    },
+    "7": {
+      "archivo": "diapositivas/07.tex",
+      "titulo": "Identidad y claves"
+    },
+    "8": {
+      "archivo": "diapositivas/08.tex",
+      "titulo": "Claves foráneas: conservar la asociación"
+    },
+    "9": {
+      "archivo": "diapositivas/09.tex",
+      "titulo": "Tres niveles del diseño"
+    },
+    "10": {
+      "archivo": "diapositivas/10.tex",
+      "titulo": "Entidades, atributos y relaciones"
+    },
+    "11": {
+      "archivo": "diapositivas/11.tex",
+      "titulo": "Cardinalidad y participación"
+    },
+    "12": {
+      "archivo": "diapositivas/12.tex",
+      "titulo": "Tres patrones de asociación"
+    },
+    "13": {
+      "archivo": "diapositivas/13.tex",
+      "titulo": "El detalle de un pedido"
+    },
+    "14": {
+      "archivo": "diapositivas/14.tex",
+      "titulo": "Modelo lógico de Comercial Horizonte"
+    },
+    "15": {
+      "archivo": "diapositivas/15.tex",
+      "titulo": "Normalización: una decisión de diseño"
+    },
+    "16": {
+      "archivo": "diapositivas/16.tex",
+      "titulo": "Primera forma normal (1FN)"
+    },
+    "17": {
+      "archivo": "diapositivas/17.tex",
+      "titulo": "Dependencias funcionales"
+    },
+    "18": {
+      "archivo": "diapositivas/18.tex",
+      "titulo": "Segunda forma normal (2FN)"
+    },
+    "19": {
+      "archivo": "diapositivas/19.tex",
+      "titulo": "Tercera forma normal (3FN)"
+    },
+    "20": {
+      "archivo": "diapositivas/20.tex",
+      "titulo": "De la tabla plana al modelo normalizado"
+    },
+    "21": {
+      "archivo": "diapositivas/21.tex",
+      "titulo": "El diseño convertido en tablas"
+    },
+    "22": {
+      "archivo": "diapositivas/22.tex",
+      "titulo": "Microsoft Access: objetos de una aplicación"
+    },
+    "23": {
+      "archivo": "diapositivas/23.tex",
+      "titulo": "Crear la base y definir Clientes"
+    },
+    "24": {
+      "archivo": "diapositivas/24.tex",
+      "titulo": "Diccionario de datos: catálogo y cabecera"
+    },
+    "25": {
+      "archivo": "diapositivas/25.tex",
+      "titulo": "Diccionario de datos: líneas de pedido"
+    },
+    "26": {
+      "archivo": "diapositivas/26.tex",
+      "titulo": "Relaciones en Access"
+    },
+    "27": {
+      "archivo": "diapositivas/27.tex",
+      "titulo": "Integridad de entidad, dominio y referencia"
+    },
+    "28": {
+      "archivo": "diapositivas/28.tex",
+      "titulo": "Datos de demostración: maestros"
+    },
+    "29": {
+      "archivo": "diapositivas/29.tex",
+      "titulo": "Datos de demostración: operaciones"
+    },
+    "30": {
+      "archivo": "diapositivas/30.tex",
+      "titulo": "Diseño de la captura de datos"
+    },
+    "31": {
+      "archivo": "diapositivas/31.tex",
+      "titulo": "Formulario de clientes"
+    },
+    "32": {
+      "archivo": "diapositivas/32.tex",
+      "titulo": "Formulario principal y subformulario"
+    },
+    "33": {
+      "archivo": "diapositivas/33.tex",
+      "titulo": "Construir la interfaz maestro--detalle"
+    },
+    "34": {
+      "archivo": "diapositivas/34.tex",
+      "titulo": "Elegir clientes y productos sin memorizar códigos"
+    },
+    "35": {
+      "archivo": "diapositivas/35.tex",
+      "titulo": "Consultar datos sin duplicarlos"
+    },
+    "36": {
+      "archivo": "diapositivas/36.tex",
+      "titulo": "Selección de filas y proyección de columnas"
+    },
+    "37": {
+      "archivo": "diapositivas/37.tex",
+      "titulo": "SELECT, FROM y WHERE"
+    },
+    "38": {
+      "archivo": "diapositivas/38.tex",
+      "titulo": "De la cuadrícula de diseño a SQL"
+    },
+    "39": {
+      "archivo": "diapositivas/39.tex",
+      "titulo": "Filtros compuestos y orden de resultados \\hfill{\\scriptsize D7.2"
+    },
+    "40": {
+      "archivo": "diapositivas/40.tex",
+      "titulo": "Texto, fechas y valores nulos en Access"
+    },
+    "41": {
+      "archivo": "diapositivas/41.tex",
+      "titulo": "Campos calculados y alias"
+    },
+    "42": {
+      "archivo": "diapositivas/42.tex",
+      "titulo": "Unión de tablas mediante identificadores"
+    },
+    "43": {
+      "archivo": "diapositivas/43.tex",
+      "titulo": "INNER JOIN: registros con coincidencia \\hfill{\\scriptsize D7.3"
+    },
+    "44": {
+      "archivo": "diapositivas/44.tex",
+      "titulo": "LEFT JOIN: conservar clientes sin pedidos \\hfill{\\scriptsize D7.4"
+    },
+    "45": {
+      "archivo": "diapositivas/45.tex",
+      "titulo": "Combinar cabecera, detalle y catálogo \\hfill{\\scriptsize D7.5"
+    },
+    "46": {
+      "archivo": "diapositivas/46.tex",
+      "titulo": "Resultado de qLineasVenta"
+    },
+    "47": {
+      "archivo": "diapositivas/47.tex",
+      "titulo": "Agrupar y calcular indicadores \\hfill{\\scriptsize D7.6"
+    },
+    "48": {
+      "archivo": "diapositivas/48.tex",
+      "titulo": "Ventas agrupadas por cliente\\hfill{\\scriptsize D7.6"
+    },
+    "49": {
+      "archivo": "diapositivas/49.tex",
+      "titulo": "Ventas de todos los clientes\\hfill{\\scriptsize D7.6"
+    },
+    "50": {
+      "archivo": "diapositivas/50.tex",
+      "titulo": "HAVING: filtrar grupos agregados \\hfill{\\scriptsize D7.7"
+    },
+    "51": {
+      "archivo": "diapositivas/51.tex",
+      "titulo": "Consulta de parámetros: un período variable"
+    },
+    "52": {
+      "archivo": "diapositivas/52.tex",
+      "titulo": "SQL también modifica estructuras y registros \\hfill{\\scriptsize D7.8"
+    },
+    "53": {
+      "archivo": "diapositivas/53.tex",
+      "titulo": "De los datos a un informe gerencial"
+    },
+    "54": {
+      "archivo": "diapositivas/54.tex",
+      "titulo": "Construir el informe en Access"
+    },
+    "55": {
+      "archivo": "diapositivas/55.tex",
+      "titulo": "Conciliación del informe de ventas"
+    },
+    "56": {
+      "archivo": "diapositivas/56.tex",
+      "titulo": "Del sistema operativo a la información de gestión"
+    }
+  },
+  "datos": {
+    "Clientes": "datos/Clientes.csv",
+    "DetallePedido": "datos/DetallePedido.csv",
+    "Pedidos": "datos/Pedidos.csv",
+    "Productos": "datos/Productos.csv",
+    "carga_sql": "datos/CARGA_SQL.txt"
+  },
+  "consultas": {
+    "qCatalogoRango": {
+      "archivo": "datos/qCatalogoRango.sql",
+      "control": "controles/qCatalogoRango.json"
+    },
+    "qClientes180": {
+      "archivo": "datos/qClientes180.sql",
+      "control": "controles/qClientes180.json",
+      "requiere": [
+        "qLineasVenta"
+      ]
+    },
+    "qClientesConteo": {
+      "archivo": "datos/qClientesConteo.sql",
+      "control": "controles/qClientesConteo.json"
+    },
+    "qClientesCuenca": {
+      "archivo": "datos/qClientesCuenca.sql",
+      "control": "controles/qClientesCuenca.json"
+    },
+    "qLineasVenta": {
+      "archivo": "datos/qLineasVenta.sql",
+      "control": "controles/qLineasVenta.json"
+    },
+    "qPedidosCliente": {
+      "archivo": "datos/qPedidosCliente.sql",
+      "control": "controles/qPedidosCliente.json"
+    },
+    "qTotalPedido": {
+      "archivo": "datos/qTotalPedido.sql",
+      "control": "controles/qTotalPedido.json",
+      "requiere": [
+        "qLineasVenta"
+      ]
+    },
+    "qVentasCliente": {
+      "archivo": "datos/qVentasCliente.sql",
+      "control": "controles/qVentasCliente.json",
+      "requiere": [
+        "qLineasVenta"
+      ]
+    },
+    "qVentasPeriodo": {
+      "archivo": "datos/qVentasPeriodo.sql",
+      "control": "controles/qVentasPeriodo.json",
+      "requiere": [
+        "qLineasVenta"
+      ]
+    },
+    "qVentasTodosClientes": {
+      "archivo": "datos/qVentasTodosClientes.sql",
+      "control": "controles/qVentasTodosClientes.json",
+      "requiere": [
+        "qVentasCliente"
+      ]
+    }
+  },
+  "control_general": "datos/CONTROLES.json"
+}

@@ -1,0 +1,2 @@
+# Contingencia local
+Material v1.1 / distribución 1.1.0. Si no hay acceso a GitHub, no reconstruir los procedimientos ni código canónico de memoria. Pedir que el profesor abra el enlace exacto del manifiesto y pegue el recurso requerido. Si la conexión falla completamente, utilizar su guía local v1.1. Caso: Comercial Horizonte; tablas Clientes (4), Productos (5), Pedidos (4), DetallePedido (7); total de referencia USD 674. Delta no tiene pedidos. Estos valores no certifican una ejecución real de Access. Continuidad: guardar la línea RESUMEN al cerrar sesión.

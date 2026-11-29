@@ -1,0 +1,25 @@
+{
+  "consulta": "qClientesConteo",
+  "filas_esperadas": [
+    [
+      1,
+      "Alba",
+      2
+    ],
+    [
+      2,
+      "Brisa",
+      1
+    ],
+    [
+      3,
+      "Cima",
+      1
+    ],
+    [
+      4,
+      "Delta",
+      0
+    ]
+  ]
+}
