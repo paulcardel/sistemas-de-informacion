@@ -1,0 +1,12 @@
+\begin{frame}{Segunda forma normal (2FN)}
+Supongamos, solo para esta ilustración, que \texttt{(IdPedido, IdProducto)} es la clave candidata de la tabla plana. La tabla está en 1FN, pero la fecha depende únicamente de IdPedido y la descripción únicamente de IdProducto.
+\begin{center}
+\begin{tikzpicture}[every node/.style={font=\small},b/.style={draw=uSixBlue,fill=uSixLight,align=center,minimum height=.8cm}]
+\node[b] (a) at (0,1.4){IdPedido};\node[b] (b) at (5,1.4){IdProducto};\node[b] (c) at (0,0){FechaPedido};\node[b] (d) at (5,0){Producto};\node[b] (e) at (2.5,-1.3){Cantidad, PrecioVenta};
+\node[font=\scriptsize,fill=white] (f) at (2.5,.05){(IdPedido, IdProducto)};
+\draw[->,thick] (a)--(c);\draw[->,thick] (b)--(d);\draw[->,uSixTeal,thick] (f)--(e);
+\end{tikzpicture}
+\end{center}
+La 2FN exige 1FN y que los atributos no primos dependan completamente de cada clave candidata, no de una parte propia. Separamos cabecera, catálogo y líneas.
+\usixsource{Cedillo, Diseño II, Segunda Forma Normal.}
+\end{frame}

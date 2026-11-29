@@ -1,0 +1,14 @@
+\begin{frame}{Entidades, atributos y relaciones}
+\begin{center}
+\begin{tikzpicture}[every node/.style={font=\small}]
+\node[draw,fill=uSixLight,minimum width=2.5cm,minimum height=.75cm] (c) at (0,0){CLIENTE};
+\node[draw,fill=uSixLight,minimum width=2.5cm,minimum height=.75cm] (p) at (8,0){PEDIDO};
+\draw[fill=uSixTeal!15,draw=uSixBlue] (4,0.65)--(5.1,0)--(4,-.65)--(2.9,0)--cycle;\node at (4,0){realiza};
+\draw (c.east)--(2.9,0);\draw (5.1,0)--(p.west);
+\draw[fill=white] (0,1.55) ellipse (1.15 and .36);\node at (0,1.55){\underline{IdCliente}};\draw (0,.38)--(0,1.19);
+\draw[fill=white] (8,1.55) ellipse (1.1 and .36);\node at (8,1.55){\underline{IdPedido}};\draw (8,.38)--(8,1.19);
+\end{tikzpicture}
+\end{center}
+En la notación de Chen, los rectángulos representan entidades, los rombos asociaciones y las elipses atributos. El subrayado indica la clave identificadora. Una entidad puede representar un objeto físico o un concepto del negocio.
+\usixsource{Cedillo, Diseño I; Administración de Datos (IRP). Diagrama propio.}
+\end{frame}

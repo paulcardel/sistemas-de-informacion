@@ -1,0 +1,16 @@
+\begin{frame}[fragile]{Ventas de todos los clientes\hfill{\scriptsize D7.6}}
+\small
+\begin{verbatim}
+SELECT C.IdCliente, C.Nombre,
+       Nz(V.TotalVentas,0) AS VentasUSD
+FROM Clientes AS C LEFT JOIN qVentasCliente AS V
+ON C.IdCliente=V.IdCliente
+ORDER BY C.Nombre;
+\end{verbatim}
+\begin{columns}[T,onlytextwidth]
+\column{.32\textwidth}
+\begin{tabular}{lr}\toprule Cliente&USD\\\midrule Alba&188\\Brisa&166\\Cima&320\\Delta&0\\\bottomrule\end{tabular}
+\column{.64\textwidth}
+Primero se guarda qVentasCliente, que agrega solo líneas con ventas. LEFT JOIN conserva todo el maestro de clientes. Nz convierte el valor nulo de la suma no encontrada en cero, para este indicador y período. No equivale a afirmar que Delta jamás compró.
+\end{columns}
+\end{frame}

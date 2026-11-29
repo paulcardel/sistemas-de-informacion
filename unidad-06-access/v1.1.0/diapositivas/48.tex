@@ -1,0 +1,10 @@
+\begin{frame}[fragile]{Ventas agrupadas por cliente\hfill{\scriptsize D7.6}}
+\begin{verbatim}
+SELECT IdCliente, Nombre, Sum(Importe) AS TotalVentas
+FROM qLineasVenta
+GROUP BY IdCliente, Nombre
+ORDER BY Sum(Importe) DESC;
+\end{verbatim}
+\begin{tabular}{lr}\toprule Cliente&Total USD\\\midrule Cima&320\\Alba&188\\Brisa&166\\\bottomrule\end{tabular}\par\medskip
+Guardar como \texttt{qVentasCliente}. Alba reúne dos pedidos (93 + 95). Esta consulta parte de las líneas: no contiene a Delta. Para incluir a todos los clientes, se utiliza otra consulta sobre el maestro.
+\end{frame}

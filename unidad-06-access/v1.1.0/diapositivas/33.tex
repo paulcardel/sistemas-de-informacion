@@ -1,0 +1,12 @@
+\begin{frame}{Construir la interfaz maestro--detalle}
+Crear $\to$ Asistente para formularios. Seleccionar campos de Pedidos y de DetallePedido, sin finalizar después de la primera tabla. Elegir la vista por Pedidos y la opción con subformulario, si aparece. Guardar \texttt{frmPedidos} y \texttt{sfrmDetalle}.
+\medskip
+En Vista Diseño del formulario principal, seleccionar el \emph{control} de subformulario. Comprobar en sus propiedades:
+\begin{itemize}
+\item Vincular campos principales: IdPedido.
+\item Vincular campos secundarios: IdPedido.
+\end{itemize}
+Al pasar de 1001 a 1002 deben cambiar las líneas, no mostrarse los siete detalles juntos.
+\usixdemo{D6 — Formulario con subformulario}
+\usixsource{Microsoft, Create a form that contains a subform.}
+\end{frame}

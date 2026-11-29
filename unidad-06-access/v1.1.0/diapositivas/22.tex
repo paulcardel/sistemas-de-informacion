@@ -1,0 +1,9 @@
+\begin{frame}{Microsoft Access: objetos de una aplicación}
+\begin{center}
+\begin{tikzpicture}[every node/.style={font=\small},b/.style={draw=uSixBlue,fill=uSixLight,rounded corners,minimum width=2.6cm,minimum height=.9cm,align=center}]
+\node[b] (a) at (0,0){Formularios\\Captura};\node[b,fill=uSixTeal!15] (b) at (4,0){Tablas\\Datos y reglas};\node[b] (c) at (8,0){Consultas\\Selección y cálculo};\node[b] (d) at (8,-1.6){Informes\\Presentación};\draw[<->,thick] (a)--(b);\draw[->,thick] (b)--(c);\draw[->,thick] (c)--(d);
+\end{tikzpicture}
+\end{center}
+Access de escritorio reúne estos objetos en un archivo \texttt{.accdb}. La vista Diseño permite configurar su estructura; la vista Hoja de datos permite consultar y editar registros. Trabajaremos en Windows con una base local ficticia.
+\usixsource{Microsoft, Learn the structure of an Access database; Laudon y Laudon, cap. 6.}
+\end{frame}

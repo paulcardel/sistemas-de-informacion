@@ -1,0 +1,12 @@
+\begin{frame}{Dependencias funcionales}
+Escribimos $X\to Y$ cuando, en toda instancia válida de la relación, dos filas con iguales valores en $X$ deben tener iguales valores en $Y$.
+\medskip
+Para una tabla de líneas con una única línea por producto y pedido:
+\begin{align*}
+\text{IdPedido}&\to\text{IdCliente, FechaPedido}\\
+\text{IdProducto}&\to\text{Producto, PrecioLista}\\
+(\text{IdPedido, IdProducto})&\to\text{Cantidad, PrecioVenta}
+\end{align*}
+Estas dependencias provienen de reglas del negocio, no de coincidencias observadas en una muestra. El precio de lista actual no determina necesariamente el precio histórico de venta.
+\usixsource{Cedillo, Diseño II, Dependencia funcional.}
+\end{frame}

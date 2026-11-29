@@ -1,0 +1,13 @@
+\begin{frame}{Selección de filas y proyección de columnas}
+\begin{columns}[T,onlytextwidth]
+\column{.48\textwidth}
+\small\textbf{Clientes}\par\smallskip
+\begin{tabular}{rll}\toprule ID&Nombre&Ciudad\\\midrule
+1&Alba&Cuenca\\2&Brisa&Loja\\3&Cima&Cuenca\\4&Delta&Azogues\\\bottomrule\end{tabular}\par
+\column{.48\textwidth}
+\small\textbf{Resultado}\par\smallskip
+\begin{tabular}{ll}\toprule Nombre&Ciudad\\\midrule Alba&Cuenca\\Cima&Cuenca\\\bottomrule\end{tabular}\par
+\end{columns}
+\medskip
+En álgebra relacional, selección ($\sigma$) filtra tuplas; proyección ($\pi$) elige atributos. SQL expresa estas ideas mediante WHERE y SELECT. La proyección relacional elimina duplicados; SQL conserva filas repetidas salvo que se utilice DISTINCT.
+\end{frame}

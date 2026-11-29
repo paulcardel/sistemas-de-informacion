@@ -1,0 +1,11 @@
+\begin{frame}{Base de datos y sistema gestor}
+Una \textbf{base de datos} es una colección organizada de datos relacionados que representa un ámbito de interés. El \textbf{SGBD} (DBMS) es el software que permite definir, almacenar, consultar y modificar esos datos bajo reglas de control.
+\begin{center}
+\begin{tikzpicture}[every node/.style={font=\small},b/.style={draw=uSixBlue,fill=uSixLight,rounded corners,align=center,minimum height=1.1cm,text width=2.5cm}]
+\node[b] (a) at (0,0){Usuarios y aplicaciones};\node[b,fill=uSixTeal!15] (b) at (4,0){SGBD\\Access};\node[b] (c) at (8,0){Base de datos\\tablas y reglas};
+\draw[<->,thick] (a)--(b);\draw[<->,thick] (b)--(c);
+\end{tikzpicture}
+\end{center}
+El gestor media entre las solicitudes de información y los datos persistentes; una aplicación no necesita conocer su organización física.
+\usixsource{Cedillo, Introducción; Administración de Datos (IRP); Laudon y Laudon, cap. 6.}
+\end{frame}

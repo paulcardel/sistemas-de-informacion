@@ -1,0 +1,14 @@
+\begin{frame}{El diseño convertido en tablas}
+\begin{tabular}{llp{5.0cm}}\toprule
+Tabla & Clave primaria & Dependencia y función\\\midrule
+Clientes & IdCliente & Datos maestros del cliente.\\
+Productos & IdProducto & Catálogo y precio vigente.\\
+Pedidos & IdPedido & Cliente asociado y fecha del pedido.\\
+DetallePedido & IdDetalle & Pedido, producto, cantidad y precio de venta.\\\bottomrule
+\end{tabular}\par
+\medskip
+La granularidad del reporte de ventas será una línea por detalle. No almacenamos el total del pedido: se calcula sumando los importes de sus líneas.
+\medskip
+\textbf{Importe de línea:} $\text{Cantidad}\times\text{PrecioVenta}$.
+\usixdemo{D1 — Del archivo plano al diagrama relacional}
+\end{frame}

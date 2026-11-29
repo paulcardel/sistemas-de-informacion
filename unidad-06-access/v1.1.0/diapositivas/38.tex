@@ -1,0 +1,16 @@
+\begin{frame}{De la cuadrícula de diseño a SQL}
+\begin{columns}[T,onlytextwidth]
+\column{.52\textwidth}
+Crear $\to$ Diseño de consulta; agregar Clientes. Incluir Nombre y Ciudad. En la fila Criterios de Ciudad escribir \texttt{"Cuenca"}. Pulsar Ejecutar (!).
+\medskip
+Cambiar a Vista SQL para observar la instrucción equivalente; guardar como \texttt{qClientesCuenca}.
+\column{.44\textwidth}
+\small\begin{tabular}{l|ll}\toprule
+Campo&Nombre&Ciudad\\\midrule
+Tabla&Clientes&Clientes\\Mostrar&Sí&Sí\\Criterios&&Cuenca\\\bottomrule
+\end{tabular}\par
+\medskip
+La cuadrícula es una representación visual de la consulta, no una hoja con resultados fijos.
+\end{columns}
+\usixdemo{D7.1 — Consultas gráficas y SQL}
+\end{frame}

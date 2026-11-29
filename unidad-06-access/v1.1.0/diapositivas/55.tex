@@ -1,0 +1,16 @@
+\begin{frame}{Conciliación del informe de ventas}
+\begin{columns}[T,onlytextwidth]
+\column{.46\textwidth}
+\begin{tabular}{lr}\toprule Cliente&Ventas USD\\\midrule Alba&188\\Brisa&166\\Cima&320\\\midrule Total&674\\\bottomrule\end{tabular}\par
+\medskip
+Delta no aparece en este informe, porque se basa en líneas de venta. No equivale a afirmar que no existe como cliente.
+\column{.5\textwidth}
+\centering
+\begin{tikzpicture}[x=.011cm,y=.72cm,every node/.style={font=\small}]
+\draw[->,gray] (0,0)--(365,0);\foreach \x in {0,100,200,300}{\draw[gray] (\x,0)--(\x,-.1);\node[below,font=\scriptsize] at (\x,-.1){\x};}
+\foreach \y/\n/\v in {1/Cima/320,2/Brisa/166,3/Alba/188}{\fill[uSixTeal] (0,\y-.2) rectangle (\v,\y+.2);\node[anchor=east] at (-7,\y){\n};\node[anchor=west,font=\scriptsize] at (\v+5,\y){\v};}
+\end{tikzpicture}
+\end{columns}
+\medskip
+Los subtotales del informe deben sumar USD 674, igual que los siete importes de la consulta. El gráfico es una representación del resultado, no un objeto adicional obligatorio en Access.
+\end{frame}

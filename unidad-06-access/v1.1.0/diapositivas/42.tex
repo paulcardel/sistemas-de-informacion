@@ -1,0 +1,11 @@
+\begin{frame}{Unión de tablas mediante identificadores}
+\begin{center}
+\begin{tikzpicture}[every node/.style={font=\small}]
+\node[anchor=west,font=\bfseries] at (0,2.4){Clientes};\node[anchor=west,font=\bfseries] at (6.3,2.4){Pedidos};
+\foreach \y/\a/\b in {1.8/1/Alba,1.1/2/Brisa,.4/3/Cima,-.3/4/Delta}{\draw[fill=uSixLight,draw=white] (0,\y-.25) rectangle (3,\y+.25);\node[anchor=west] at (.15,\y){\a\quad\b};}
+\foreach \y/\a/\b in {1.8/1001/1,1.1/1002/2,.4/1003/1,-.3/1004/3}{\draw[fill=uSixLight,draw=white] (6.3,\y-.25) rectangle (9.7,\y+.25);\node[anchor=west] at (6.45,\y){\a\quad cliente \b};}
+\draw[thick,uSixTeal] (3,1.8)--(6.3,1.8);\draw[thick,uSixTeal] (3,1.8)--(6.3,.4);\draw[thick,uSixTeal] (3,1.1)--(6.3,1.1);\draw[thick,uSixTeal] (3,.4)--(6.3,-.3);
+\end{tikzpicture}
+\end{center}
+El JOIN compara la PK con la FK. El nombre del cliente se recupera desde Clientes, sin almacenarlo repetido en cada pedido.
+\end{frame}

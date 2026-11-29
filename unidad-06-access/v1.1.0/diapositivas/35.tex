@@ -1,0 +1,10 @@
+\begin{frame}{Consultar datos sin duplicarlos}
+Una consulta define cómo recuperar información a partir de una o más tablas. Puede seleccionar filas, columnas, combinar relaciones o calcular indicadores. El resultado puede alimentar formularios e informes.
+\begin{center}
+\begin{tikzpicture}[every node/.style={font=\small},b/.style={draw=uSixBlue,fill=uSixLight,rounded corners,minimum width=2.5cm,minimum height=.8cm,align=center}]
+\node[b](a)at(0,0){Tablas};\node[b](b)at(3.9,0){Consulta SQL};\node[b](c)at(7.8,0){Resultado};\draw[->,thick](a)--(b);\draw[->,thick](b)--(c);
+\end{tikzpicture}
+\end{center}
+SQL significa \emph{Structured Query Language}. Permite expresar qué datos se necesitan; el gestor determina cómo ejecutar la consulta. En Access, una consulta de selección no altera los datos.
+\usixsource{Cedillo, Álgebra relacional y SQL; SQL (IRP); Laudon y Laudon, cap. 6.}
+\end{frame}

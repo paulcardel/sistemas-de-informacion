@@ -1,0 +1,19 @@
+\begin{frame}{Datos de demostración: operaciones}
+\begin{columns}[T,onlytextwidth]
+\column{.46\textwidth}
+\textbf{Pedidos}\par\smallskip
+\small\begin{tabular}{rrl}\toprule
+Pedido & Cliente & Fecha\\\midrule
+1001&1&01/11/2026\\1002&2&02/11/2026\\1003&1&05/11/2026\\1004&3&06/11/2026\\\bottomrule
+\end{tabular}\par
+\column{.51\textwidth}
+\textbf{DetallePedido}\par\smallskip
+\small\begin{tabular}{rrrrr}\toprule
+ID & Ped. & Prod. & Cant. & Precio\\\midrule
+1&1001&101&2&24\\2&1001&103&3&15\\3&1002&102&1&150\\4&1002&105&2&8\\5&1003&104&2&35\\6&1003&101&1&25\\7&1004&102&2&160\\\bottomrule
+\end{tabular}\par
+\end{columns}
+\medskip
+PrecioVenta conserva el importe unitario negociado; puede diferir de PrecioLista.
+\usixdemo{D4 — Cargar registros y probar las restricciones}
+\end{frame}

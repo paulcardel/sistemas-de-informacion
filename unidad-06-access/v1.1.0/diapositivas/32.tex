@@ -1,0 +1,12 @@
+\begin{frame}{Formulario principal y subformulario}
+\begin{center}
+\begin{tikzpicture}[every node/.style={font=\small}]
+\draw[rounded corners,draw=uSixBlue,fill=uSixLight] (0,0) rectangle (10.6,3.3);
+\node[anchor=west,font=\bfseries\small] at (.35,2.95){Pedido 1001};\node[anchor=west] at (.35,2.35){Cliente: Alba};\node[anchor=west] at (5.8,2.35){Fecha: 01/11/2026};
+\draw[fill=white,draw=uSixTeal,thick] (.35,.3) rectangle (10.25,1.95);
+\node[anchor=west,font=\scriptsize\bfseries] at (.6,1.62){Producto};\node at (6,1.62){Cantidad};\node at (8.6,1.62){Precio};
+\draw[gray] (.6,1.38)--(10,1.38);\node[anchor=west] at (.6,1.08){Teclado};\node at (6,1.08){2};\node at (8.6,1.08){24};\node[anchor=west] at (.6,.65){Mouse};\node at (6,.65){3};\node at (8.6,.65){15};
+\end{tikzpicture}
+\end{center}
+El formulario principal representa una cabecera; el subformulario muestra las líneas relacionadas mediante IdPedido. Es una interfaz maestro--detalle (uno a varios).
+\end{frame}

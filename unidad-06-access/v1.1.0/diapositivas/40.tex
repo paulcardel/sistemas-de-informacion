@@ -1,0 +1,14 @@
+\begin{frame}[fragile]{Texto, fechas y valores nulos en Access}
+\begin{verbatim}
+SELECT Nombre FROM Clientes
+WHERE Ciudad IN ('Cuenca','Loja');
+\end{verbatim}
+\begin{verbatim}
+SELECT IdPedido FROM Pedidos
+WHERE FechaPedido >= DateSerial(2026,11,1)
+  AND FechaPedido < DateSerial(2026,12,1);
+\end{verbatim}
+\small
+Para texto parcial, \texttt{LIKE 'C*'} funciona en el modo ANSI-89 habitual de Access; en ANSI-92 se usa \texttt{\%}. Para ausencia de valor se utiliza \texttt{IS NULL}, no \texttt{= NULL}. DateSerial evita interpretar una fecha ambigua según el formato regional.
+\usixsource{Microsoft, Access wildcard character reference; Examples of using dates as criteria.}
+\end{frame}

@@ -1,0 +1,11 @@
+\begin{frame}[fragile]{INNER JOIN: registros con coincidencia \hfill{\scriptsize D7.3}}
+\begin{verbatim}
+SELECT P.IdPedido, C.Nombre, P.FechaPedido
+FROM Clientes AS C INNER JOIN Pedidos AS P
+ON C.IdCliente = P.IdCliente
+ORDER BY P.IdPedido;
+\end{verbatim}
+\begin{tabular}{rl}\toprule Pedido&Nombre\\\midrule1001&Alba\\1002&Brisa\\1003&Alba\\1004&Cima\\\bottomrule\end{tabular}\par
+\medskip
+La consulta tiene cuatro filas, una por pedido. Delta no aparece porque no tiene un pedido relacionado. Los alias C y P califican los nombres de campos y facilitan la lectura.
+\end{frame}

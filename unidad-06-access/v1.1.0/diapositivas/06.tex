@@ -1,0 +1,14 @@
+\begin{frame}{Dominios y significado de los campos}
+\begin{tabular}{lll}\toprule
+Campo & Dominio conceptual & Tipo en Access\\\midrule
+IdCliente & Entero identificador & Número (entero largo)\\
+Nombre & Texto no vacío & Texto corto\\
+FechaPedido & Fecha de operación & Fecha/Hora\\
+PrecioVenta & Importe monetario & Moneda\\
+Cantidad & Entero positivo & Número (entero largo)\\\bottomrule
+\end{tabular}\par
+\medskip
+El dominio restringe los valores válidos más allá del tipo físico. Una cantidad de $-3$ puede ser un entero válido, pero no es una cantidad permitida en este sistema de pedidos.
+\medskip
+\texttt{Null} representa ausencia de valor; no equivale a cero ni a una cadena vacía.
+\end{frame}

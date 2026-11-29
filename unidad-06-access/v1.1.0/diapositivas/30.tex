@@ -1,0 +1,14 @@
+\begin{frame}{Diseño de la captura de datos}
+Un formulario es una interfaz para consultar o editar registros de una tabla o consulta. No es otra copia de los datos: los controles vinculados leen y escriben en el origen de registros.
+\medskip
+\begin{center}
+\begin{tikzpicture}[every node/.style={font=\small}]
+\draw[rounded corners,draw=uSixBlue,fill=uSixLight] (0,0) rectangle (10,2.1);
+\node[anchor=west,font=\small\bfseries] at (.35,1.75){Ficha de cliente};
+\node[anchor=west] at (.4,1.1){Nombre};\draw[fill=white] (2, .85) rectangle (5,1.35);\node at (3.5,1.1){Alba};
+\node[anchor=west] at (5.5,1.1){Ciudad};\draw[fill=white] (7,.85) rectangle (9.6,1.35);\node at (8.3,1.1){Cuenca};
+\node[anchor=west,font=\scriptsize] at (.4,.35){Registro 1 de 4};
+\end{tikzpicture}
+\end{center}
+Vista Diseño configura controles y propiedades; Vista Formulario permite trabajar con los datos.
+\end{frame}

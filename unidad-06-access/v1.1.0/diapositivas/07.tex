@@ -1,0 +1,8 @@
+\begin{frame}{Identidad y claves}
+Una \textbf{superclave} identifica de manera única a cada registro; una \textbf{clave candidata} es una superclave mínima. La \textbf{clave primaria} es la candidata elegida para identificar los registros de la tabla.
+\medskip
+En Clientes, \texttt{IdCliente} identifica al cliente aunque dos personas compartan nombre o ciudad. La combinación \texttt{IdCliente, Nombre} también identifica, pero no es mínima.
+\medskip
+Una clave primaria puede ser simple o compuesta. Debe ser única y no nula. Es conveniente que su valor sea estable.
+\usixsource{Cedillo, Diseño de Base de Datos I; Microsoft, Database design basics.}
+\end{frame}

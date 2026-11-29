@@ -1,0 +1,16 @@
+\begin{frame}{De los datos a un informe gerencial}
+\begin{columns}[T,onlytextwidth]
+\column{.52\textwidth}
+Un informe organiza los resultados de una tabla o consulta para lectura, impresión y distribución. Se diferencia del formulario porque su finalidad es presentar información, no capturarla.
+\medskip
+Para Comercial Horizonte interesa mostrar el detalle vendido por cliente, con subtotales y un total general.
+\column{.45\textwidth}
+\centering
+\begin{tikzpicture}[every node/.style={font=\scriptsize}]
+\draw[draw=uSixBlue,fill=white] (0,0) rectangle (4.5,3.6);
+\draw[fill=uSixBlue] (0,3.1) rectangle (4.5,3.6);\node[text=white] at (2.25,3.35){Ventas por cliente};
+\node[anchor=west] at (.25,2.8){Alba};\node[anchor=west] at (.25,2.45){1001 \quad Teclado};\node[anchor=east] at (4.2,2.45){48};\node[anchor=west] at (.25,2.15){\ldots};\node[anchor=east] at (4.2,1.85){Subtotal: 188};\draw[gray] (.25,1.65)--(4.2,1.65);\node[anchor=west] at (.25,1.35){Brisa};\node[anchor=west] at (.25,1.05){\ldots};\node[anchor=east] at (4.2,.75){Subtotal: 166};\node[anchor=west] at (.25,.50){Cima: 320};\node[anchor=east,font=\scriptsize\bfseries] at (4.2,.14){Total general: 674};
+\end{tikzpicture}
+\end{columns}
+\usixsource{Microsoft, Create a simple report; Laudon y Laudon, cap. 6. Esquema ilustrativo propio.}
+\end{frame}

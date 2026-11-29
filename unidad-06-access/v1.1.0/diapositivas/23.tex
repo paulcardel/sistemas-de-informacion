@@ -1,0 +1,19 @@
+\begin{frame}{Crear la base y definir Clientes}
+\begin{columns}[T,onlytextwidth]
+\column{.49\textwidth}
+En Access: Archivo $\to$ Nuevo $\to$ Base de datos en blanco. Guardar como \texttt{Horizonte.accdb}.
+\medskip
+Crear $\to$ Diseño de tabla. Definir los campos, seleccionar IdCliente y pulsar Clave principal. Guardar como Clientes.
+\column{.48\textwidth}
+\small
+\begin{tabular}{ll}\toprule
+Campo & Tipo\\\midrule
+IdCliente & Número/entero largo\\Nombre & Texto corto\\Ciudad & Texto corto\\\bottomrule
+\end{tabular}\par
+\medskip
+Nombre y Ciudad: tamaño 60, Requerido = Sí; permitir longitud cero = No.
+\end{columns}
+\medskip
+Para reproducir datos y resultados exactamente, las claves de este ejemplo se ingresan manualmente como enteros largos. En producción también es habitual utilizar Autonumeración.
+\usixdemo{D2 — Creación de tablas}
+\end{frame}

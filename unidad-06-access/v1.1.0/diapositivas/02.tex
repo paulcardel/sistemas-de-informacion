@@ -1,0 +1,18 @@
+\begin{frame}{Una empresa que recibe pedidos}
+\begin{columns}[T,onlytextwidth]
+\column{.52\textwidth}
+Una distribuidora registra clientes, catálogo de productos y pedidos. El área comercial necesita consultar ventas por cliente; el personal operativo necesita registrar cada pedido sin volver a escribir todos los datos.
+\medskip
+La información debe mantenerse consistente aunque cambien los precios del catálogo o el domicilio de un cliente.
+\column{.44\textwidth}
+\centering
+\begin{tikzpicture}[every node/.style={font=\small},box/.style={draw=uSixBlue,rounded corners,fill=uSixLight,minimum width=3.2cm,minimum height=.8cm,align=center}]
+\node[box] (a) at (0,2.4){Clientes};
+\node[box] (b) at (0,1.2){Pedidos};
+\node[box] (c) at (0,0){Productos};
+\draw[->,thick,uSixTeal] (a)--(b);\draw[->,thick,uSixTeal] (c)--(b);
+\end{tikzpicture}
+\end{columns}
+\medskip
+Trabajaremos con un caso ficticio, \textbf{Comercial Horizonte}, a lo largo de toda la unidad.
+\end{frame}

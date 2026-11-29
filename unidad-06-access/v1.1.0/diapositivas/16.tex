@@ -1,0 +1,18 @@
+\begin{frame}{Primera forma normal (1FN)}
+\centering
+\begin{tabular}{lll}\toprule
+IdPedido & Cliente & Productos\\\midrule
+1001 & Alba & Teclado; Mouse\\1002 & Brisa & Monitor; Cable\\\bottomrule
+\end{tabular}\par
+\par\medskip
+$\downarrow$ una línea por producto $\downarrow$
+\par\medskip
+\begin{tabular}{llllr}\toprule
+IdPedido & IdProducto & Cliente & Producto & Cantidad\\\midrule
+1001&101&Alba&Teclado&2\\1001&103&Alba&Mouse&3\\1002&102&Brisa&Monitor&1\\1002&105&Brisa&Cable&2\\\bottomrule
+\end{tabular}\par
+\medskip
+\raggedright
+Cada atributo contiene un valor del dominio previsto. La atomicidad depende de cómo se usan los datos. La 1FN no elimina por sí sola las redundancias entre filas.
+\usixsource{Cedillo, Diseño II, Primera Forma Normal.}
+\end{frame}

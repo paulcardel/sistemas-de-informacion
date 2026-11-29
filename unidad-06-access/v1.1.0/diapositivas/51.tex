@@ -1,0 +1,13 @@
+\begin{frame}[fragile]{Consulta de parámetros: un período variable}
+\small
+\begin{verbatim}
+PARAMETERS [Fecha inicial] DateTime,
+           [Fecha final exclusiva] DateTime;
+SELECT IdPedido, Nombre, Producto, Importe
+FROM qLineasVenta
+WHERE FechaPedido >= [Fecha inicial]
+ AND FechaPedido < [Fecha final exclusiva];
+\end{verbatim}
+\medskip
+Guardar como \texttt{qVentasPeriodo}. Access solicita las fechas al ejecutar. Del 01/11/2026 al 03/11/2026 (exclusivo) devuelve cuatro líneas de dos pedidos y un total de USD 259. El extremo exclusivo evita perder operaciones con hora en el último día incluido.
+\end{frame}

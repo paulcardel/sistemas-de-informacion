@@ -1,0 +1,14 @@
+\begin{frame}{Diccionario de datos: catálogo y cabecera}
+\small
+\begin{tabular}{lll}\toprule
+Tabla/campo & Tipo & Propiedad\\\midrule
+Productos.IdProducto & Número/entero largo & PK\\
+Productos.Producto & Texto corto (60) & Requerido, no vacío\\
+Productos.PrecioLista & Moneda & Requerido, $\geq 0$\\\midrule
+Pedidos.IdPedido & Número/entero largo & PK\\
+Pedidos.IdCliente & Número/entero largo & FK, requerido\\
+Pedidos.FechaPedido & Fecha/Hora & Requerido\\\bottomrule
+\end{tabular}\par
+\medskip
+La FK debe ser compatible con la clave que referencia. Si el campo principal es Autonumeración, la FK correspondiente suele ser Número con tamaño Entero largo.
+\end{frame}

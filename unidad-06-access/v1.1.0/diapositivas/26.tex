@@ -1,0 +1,19 @@
+\begin{frame}{Relaciones en Access}
+\begin{columns}[T,onlytextwidth]
+\column{.55\textwidth}
+Herramientas de base de datos $\to$ Relaciones. Agregar las cuatro tablas y arrastrar cada PK a su FK:
+\begin{itemize}
+\item Clientes.IdCliente a Pedidos.IdCliente.
+\item Pedidos.IdPedido a DetallePedido.IdPedido.
+\item Productos.IdProducto a DetallePedido.IdProducto.
+\end{itemize}
+Marcar Exigir integridad referencial y crear cada relación. Guardar el diseño.
+\column{.41\textwidth}
+\centering
+\begin{tikzpicture}[every node/.style={font=\scriptsize},b/.style={draw=uSixBlue,fill=uSixLight,minimum width=2.3cm,minimum height=.6cm}]
+\node[b](c)at(0,2){Clientes};\node[b](p)at(0,.9){Pedidos};\node[b](d)at(0,-.2){DetallePedido};\node[b](x)at(0,-1.3){Productos};
+\draw[thick](c)--node[right,pos=.15]{1}node[right,pos=.85]{$\infty$}(p);\draw[thick](p)--node[right,pos=.15]{1}node[right,pos=.85]{$\infty$}(d);\draw[thick](x)--node[right,pos=.15]{1}node[right,pos=.85]{$\infty$}(d);
+\end{tikzpicture}
+\end{columns}
+\usixdemo{D3 — Relaciones e integridad referencial}
+\end{frame}

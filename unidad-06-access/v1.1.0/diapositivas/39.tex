@@ -1,0 +1,11 @@
+\begin{frame}[fragile]{Filtros compuestos y orden de resultados \hfill{\scriptsize D7.2}}
+\begin{verbatim}
+SELECT IdProducto, Producto, PrecioLista
+FROM Productos
+WHERE PrecioLista >= 15 AND PrecioLista <= 35
+ORDER BY PrecioLista DESC, IdProducto;
+\end{verbatim}
+\begin{tabular}{rlr}\toprule ID&Producto&Precio\\\midrule104&Base&35\\101&Teclado&25\\103&Mouse&15\\\bottomrule\end{tabular}\par
+\medskip
+AND exige ambas condiciones; OR admite al menos una. Utilizar paréntesis al combinar reglas. ORDER BY ordena el resultado; DESC indica orden descendente y ASC ascendente.
+\end{frame}

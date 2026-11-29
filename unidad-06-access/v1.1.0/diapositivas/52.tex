@@ -1,0 +1,14 @@
+\begin{frame}[fragile]{SQL también modifica estructuras y registros \hfill{\scriptsize D7.8}}
+\small
+\begin{verbatim}
+CREATE TABLE DemoTemporal (Id LONG PRIMARY KEY,
+                           Nota TEXT(60));
+INSERT INTO DemoTemporal (Id, Nota) VALUES (1,'Prueba');
+UPDATE DemoTemporal SET Nota='Revisada' WHERE Id=1;
+DELETE FROM DemoTemporal WHERE Id=1;
+DROP TABLE DemoTemporal;
+\end{verbatim}
+\medskip
+DDL define estructuras; DML manipula registros. SELECT recupera datos (a menudo se distingue como lenguaje de consulta). En Access ejecutar cada instrucción por separado en Vista SQL; las consultas de acción modifican datos y requieren revisión previa. El ejemplo usa una tabla temporal creada para ello, nunca las tablas del sistema comercial.
+\usixsource{SQL (IRP); Microsoft, Create or modify tables or indexes using a data-definition query.}
+\end{frame}

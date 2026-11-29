@@ -1,0 +1,13 @@
+\begin{frame}{Diccionario de datos: líneas de pedido}
+\small
+\begin{tabular}{lll}\toprule
+Campo & Tipo & Propiedad\\\midrule
+IdDetalle & Número/entero largo & PK\\
+IdPedido & Número/entero largo & FK, requerido\\
+IdProducto & Número/entero largo & FK, requerido\\
+Cantidad & Número/entero largo & Requerido, $>0$\\
+PrecioVenta & Moneda & Requerido, $\geq 0$\\\bottomrule
+\end{tabular}\par
+\medskip
+En la parte inferior de Vista Diseño, establecer Regla de validación para Cantidad y PrecioVenta; añadir texto de validación comprensible. La clave principal crea un índice único. Para las FK, se permiten duplicados.
+\end{frame}

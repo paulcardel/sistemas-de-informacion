@@ -1,0 +1,11 @@
+\begin{frame}{El detalle de un pedido}
+\begin{center}
+\begin{tikzpicture}[every node/.style={font=\small},b/.style={draw=uSixBlue,fill=uSixLight,minimum width=2.3cm,minimum height=.9cm,align=center}]
+\node[b] (p) at (0,1.4){PEDIDO};\node[b] (x) at (8,1.4){PRODUCTO};\draw[thick] (p)--node[above]{N:M} (x);
+\node[b] (p2) at (0,-.5){Pedidos};\node[b,fill=uSixTeal!15,minimum width=3cm] (d) at (4,-.5){DetallePedido};\node[b] (x2) at (8,-.5){Productos};
+\draw[thick] (p2)--node[above,pos=.12]{1}node[above,pos=.88]{$\infty$}(d);\draw[thick] (d)--node[above,pos=.12]{$\infty$}node[above,pos=.88]{1}(x2);
+\draw[->,uSixTeal,thick] (4,1.1)--(4,.05);
+\end{tikzpicture}
+\end{center}
+Cantidad y precio de venta son propiedades de cada línea del pedido, no del cliente ni del producto aislado. La tabla asociativa permite conservar el precio acordado en cada operación aunque el catálogo cambie.
+\end{frame}

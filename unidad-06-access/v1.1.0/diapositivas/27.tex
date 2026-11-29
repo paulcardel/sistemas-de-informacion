@@ -1,0 +1,11 @@
+\begin{frame}{Integridad de entidad, dominio y referencia}
+\begin{tabular}{p{3.0cm}p{7.8cm}}\toprule
+Restricción & Comportamiento esperado\\\midrule
+Entidad & No se admite repetir IdCliente=1 en Clientes ni dejar la PK nula.\\[4pt]
+Dominio & Cantidad debe ser un entero positivo; se rechaza $-2$ mediante la regla de validación.\\[4pt]
+Referencia & Un pedido con IdCliente=99 se rechaza si ese cliente no existe.\\\bottomrule
+\end{tabular}\par
+\medskip
+Actualizar en cascada propaga cambios de clave; eliminar en cascada borra los registros dependientes. Las dejamos desactivadas. La integridad referencial no exige que todo pedido tenga al menos una línea: esa es una regla adicional del proceso.
+\usixsource{Microsoft, Create, edit or delete a relationship; Restrict data input by using validation rules.}
+\end{frame}

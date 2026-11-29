@@ -1,0 +1,15 @@
+\begin{frame}{Modelo lógico de Comercial Horizonte}
+\centering
+\begin{tikzpicture}[every node/.style={font=\small},b/.style={draw=uSixBlue,fill=uSixLight,align=left,inner sep=7pt,text width=2.55cm}]
+\node[b] (c) at (0,1.7){\textbf{Clientes}\\IdCliente (PK)\\Nombre\\Ciudad};
+\node[b] (p) at (4.15,1.7){\textbf{Pedidos}\\IdPedido (PK)\\IdCliente (FK)\\FechaPedido};
+\node[b] (d) at (4.15,-1.2){\textbf{DetallePedido}\\IdDetalle (PK)\\IdPedido (FK)\\IdProducto (FK)\\Cantidad\\PrecioVenta};
+\node[b] (x) at (8.3,-1.2){\textbf{Productos}\\IdProducto (PK)\\Producto\\PrecioLista};
+\draw[thick] (c.east)--node[above,pos=.1]{1}node[above,pos=.9]{$\infty$}(p.west);
+\draw[thick] (p.south)--node[right,pos=.15]{1}node[right,pos=.85]{$\infty$}(d.north);
+\draw[thick] (d.east)--node[above,pos=.1]{$\infty$}node[above,pos=.9]{1}(x.west);
+\end{tikzpicture}\par
+\medskip
+\raggedright
+Cada línea tiene un identificador propio. Se permiten varias líneas del mismo producto en un pedido; si el negocio lo prohíbe, se añade una restricción única sobre la pareja de FK.
+\end{frame}

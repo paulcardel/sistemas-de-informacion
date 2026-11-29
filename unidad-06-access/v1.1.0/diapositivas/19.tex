@@ -1,0 +1,12 @@
+\begin{frame}{Tercera forma normal (3FN)}
+En Pedidos, si almacenamos además NombreCliente y Ciudad, existe una dependencia transitiva:
+\begin{center}
+\begin{tikzpicture}[every node/.style={font=\small},b/.style={draw=uSixBlue,fill=uSixLight,minimum height=.8cm,align=center}]
+\node[b] (a) at (0,0){IdPedido};\node[b] (b) at (3.7,0){IdCliente};\node[b] (c) at (7.7,0){Nombre, Ciudad};\draw[->,thick] (a)--(b);\draw[->,thick] (b)--(c);
+\end{tikzpicture}
+\end{center}
+El nombre y la ciudad describen al cliente; trasladarlos a Clientes evita repetirlos por pedido. En términos formales, para toda dependencia funcional no trivial $X\to A$ válida en el esquema, en 3FN $X$ es superclave o $A$ es atributo primo (pertenece a alguna clave candidata).
+\medskip
+En este ejemplo, unir cada FK con su PK reconstruye la información original de las líneas; no toda descomposición arbitraria tiene esa propiedad.
+\usixsource{Cedillo, Diseño II, Tercera Forma Normal; Microsoft, Database design basics.}
+\end{frame}

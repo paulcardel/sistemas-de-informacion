@@ -1,0 +1,19 @@
+\begin{frame}{De la tabla plana al modelo normalizado}
+\small
+Partimos de las líneas del pedido 1001. Para ilustrar la descomposición se supone una línea por producto en cada pedido.
+\begin{center}
+\begin{tabular}{rrrrllr}\toprule
+Pedido&Cliente&Producto&Cant.&Nombre&Artículo&Precio venta\\\midrule
+1001&1&101&2&Alba&Teclado&24\\
+1001&1&103&3&Alba&Mouse&15\\\bottomrule
+\end{tabular}\par\smallskip
+\begin{tikzpicture}[every node/.style={font=\scriptsize},b/.style={draw=uSixBlue,fill=uSixLight,align=left,inner sep=4pt}]
+\node[b](c)at(0,0){\textbf{Clientes}\\1: Alba};
+\node[b](p)at(3.1,0){\textbf{Pedidos}\\1001: cliente 1};
+\node[b](d)at(6.6,0){\textbf{DetallePedido}\\1001,101,2,24\\1001,103,3,15};
+\node[b](x)at(10,0){\textbf{Productos}\\101: Teclado\\103: Mouse};
+\draw[thick,uSixTeal](c)--(p);\draw[thick,uSixTeal](p)--(d);\draw[thick,uSixTeal](d)--(x);
+\end{tikzpicture}
+\end{center}
+El nombre se almacena una vez por cliente y la descripción una vez por producto. En el modelo definitivo, cada detalle recibe además IdDetalle; así se admiten productos repetidos en un mismo pedido. La reconstrucción utiliza las FK, no los nombres.
+\end{frame}

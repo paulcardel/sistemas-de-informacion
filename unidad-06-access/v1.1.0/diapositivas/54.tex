@@ -1,0 +1,11 @@
+\begin{frame}{Construir el informe en Access}
+Seleccionar Crear $\to$ Asistente para informes. Origen: \texttt{qLineasVenta}. Incluir Nombre, IdCliente, IdPedido, Producto, Cantidad, PrecioVenta e Importe.
+\begin{itemize}
+\item Agrupar por IdCliente y mostrar Nombre en el encabezado del grupo.
+\item Ordenar por IdPedido y Producto; ajustar anchos y formato monetario.
+\item En el pie del grupo, colocar un cuadro de texto con origen \texttt{=Sum([Importe])}.
+\item En el pie del informe, colocar otro cuadro de texto con la misma expresión para el total general.
+\end{itemize}
+Guardar como \texttt{rptVentasCliente}; abrir Vista preliminar para comprobar paginación y totales. En instalaciones localizadas, Access puede mostrar la función Suma.
+\usixdemo{D8 — Informe agrupado y conciliación}
+\end{frame}

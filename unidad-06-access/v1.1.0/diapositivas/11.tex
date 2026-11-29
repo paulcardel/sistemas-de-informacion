@@ -1,0 +1,13 @@
+\begin{frame}{Cardinalidad y participación}
+\begin{center}
+\begin{tikzpicture}[every node/.style={font=\small},b/.style={draw=uSixBlue,fill=uSixLight,minimum width=2.6cm,minimum height=.75cm}]
+\node[b] (a) at (0,0){CLIENTE};\node[b] (b) at (8,0){PEDIDO};\draw[thick] (a)--node[above,pos=.20]{0..N} node[above,pos=.80]{1..1} node[below]{realiza} (b);
+\end{tikzpicture}
+\end{center}
+En esta convención mín--máx junto a cada entidad, el par indica cuántas asociaciones puede tener una instancia de esa entidad.
+\begin{itemize}
+\item Un cliente puede realizar ninguno, uno o varios pedidos (0..N).
+\item Cada pedido pertenece a exactamente un cliente (1..1).
+\end{itemize}
+La cardinalidad máxima distingue uno de muchos; la mínima expresa si la participación es opcional u obligatoria. En el diagrama de tablas de Access, el símbolo $1$ y el símbolo $\infty$ se leen junto a los extremos de la relación, no como estos pares mín--máx.
+\end{frame}

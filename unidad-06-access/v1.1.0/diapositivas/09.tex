@@ -1,0 +1,10 @@
+\begin{frame}{Tres niveles del diseño}
+\begin{center}
+\begin{tikzpicture}[every node/.style={font=\small},b/.style={draw=uSixBlue,fill=uSixLight,rounded corners,minimum width=3.2cm,minimum height=1.1cm,align=center}]
+\node[b] (a) at (0,0){Conceptual\\Entidades y asociaciones};\node[b] (b) at (4.3,0){Lógico\\Tablas, PK y FK};\node[b] (c) at (8.6,0){Implementación\\Tipos, reglas, objetos};
+\draw[->,thick] (a)--(b);\draw[->,thick] (b)--(c);
+\end{tikzpicture}
+\end{center}
+Primero se entiende el negocio; después se decide cómo representarlo en relaciones; finalmente se configura el gestor. Elegir columnas en Access antes de entender las reglas de negocio puede producir un modelo difícil de mantener.
+\usixsource{Laudon y Laudon, cap. 6; Cedillo, Diseño I.}
+\end{frame}

@@ -1,0 +1,9 @@
+\begin{frame}{Del sistema operativo a la información de gestión}
+\begin{center}
+\begin{tikzpicture}[every node/.style={font=\small},b/.style={draw=uSixBlue,fill=uSixLight,rounded corners,minimum width=2.5cm,minimum height=.8cm,align=center}]
+\node[b](a)at(0,0){Captura\\Formulario};\node[b](b)at(3.3,0){Almacenamiento\\Tablas y reglas};\node[b](c)at(6.6,0){Consulta\\Cálculos};\node[b](d)at(9.9,0){Informe\\Decisión};\draw[->,thick](a)--(b);\draw[->,thick](b)--(c);\draw[->,thick](c)--(d);
+\end{tikzpicture}
+\end{center}
+La calidad del informe depende de la estructura de datos, las restricciones y la consulta que lo alimenta. Para conservar el sistema, realizar copias del archivo, limitar accesos a los datos y evitar distribuir registros personales. Access local es adecuado para esta práctica; no sustituye automáticamente un gestor servidor cuando se necesitan otros niveles de concurrencia, seguridad o escalabilidad.
+\usixsource{Cedillo, Integridad y Seguridad; Laudon y Laudon, cap. 6.}
+\end{frame}

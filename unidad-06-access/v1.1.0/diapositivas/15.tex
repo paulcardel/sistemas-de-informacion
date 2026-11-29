@@ -1,0 +1,10 @@
+\begin{frame}{Normalización: una decisión de diseño}
+Al almacenar datos de varias entidades en una única tabla aparecen anomalías:
+\begin{itemize}
+\item \textbf{Actualización:} cambiar la ciudad de Alba en una fila y dejar otra sin modificar.
+\item \textbf{Inserción:} no poder registrar un producto nuevo hasta que alguien lo compre.
+\item \textbf{Eliminación:} borrar el último pedido y perder la única descripción del producto.
+\end{itemize}
+Normalizar consiste en reorganizar relaciones atendiendo a las dependencias entre atributos. El objetivo es reducir redundancia evitable y preservar la información al recombinar las tablas.
+\usixsource{Laudon y Laudon, cap. 6; Cedillo, Diseño II (Normalización).}
+\end{frame}

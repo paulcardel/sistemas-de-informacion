@@ -1,0 +1,12 @@
+\begin{frame}{Claves foráneas: conservar la asociación}
+\begin{center}
+\begin{tikzpicture}[every node/.style={font=\small},t/.style={draw=uSixBlue,rounded corners,inner sep=7pt,align=left,fill=uSixLight}]
+\node[t] (c) at (0,0){\textbf{Clientes}\\\underline{IdCliente} (PK)\\Nombre\\Ciudad};
+\node[t] (p) at (6,0){\textbf{Pedidos}\\\underline{IdPedido} (PK)\\IdCliente (FK)\\FechaPedido};
+\draw[thick,uSixTeal,->] (p.west)--node[above,align=center]{referencia} (c.east);
+\end{tikzpicture}
+\end{center}
+La clave foránea almacena el identificador de una fila relacionada. Puede repetirse: los pedidos 1001 y 1003 pertenecen al mismo cliente 1. No necesita ser única en Pedidos.
+\medskip
+La integridad referencial exige que toda referencia no nula corresponda a una clave existente.
+\end{frame}

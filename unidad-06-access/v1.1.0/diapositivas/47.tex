@@ -1,0 +1,11 @@
+\begin{frame}[fragile]{Agrupar y calcular indicadores \hfill{\scriptsize D7.6}}
+\begin{verbatim}
+SELECT IdPedido, Sum(Importe) AS TotalPedido
+FROM qLineasVenta
+GROUP BY IdPedido
+ORDER BY IdPedido;
+\end{verbatim}
+\begin{tabular}{rr}\toprule Pedido&Total USD\\\midrule1001&93\\1002&166\\1003&95\\1004&320\\\bottomrule\end{tabular}\par
+\medskip
+GROUP BY cambia la granularidad de línea a pedido. SUM agrega los importes de cada grupo. AVG, MIN, MAX y COUNT permiten obtener otros indicadores; se debe especificar qué representa una fila antes de agregarlos.
+\end{frame}

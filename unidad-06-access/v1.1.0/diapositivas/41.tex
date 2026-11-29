@@ -1,0 +1,10 @@
+\begin{frame}[fragile]{Campos calculados y alias}
+\begin{verbatim}
+SELECT IdDetalle, IdPedido, Cantidad, PrecioVenta,
+       Cantidad * PrecioVenta AS Importe
+FROM DetallePedido;
+\end{verbatim}
+\small\begin{tabular}{rrrrr}\toprule Detalle&Pedido&Cantidad&Precio&Importe\\\midrule1&1001&2&24&48\\2&1001&3&15&45\\3&1002&1&150&150\\\bottomrule\end{tabular}\par
+\medskip
+AS da un nombre al campo calculado. En Vista Diseño se puede escribir \texttt{Importe: [Cantidad]*[PrecioVenta]} en una columna nueva. El cálculo se obtiene al ejecutar la consulta y conserva la granularidad de línea.
+\end{frame}
